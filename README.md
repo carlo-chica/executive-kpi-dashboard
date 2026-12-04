@@ -14,7 +14,7 @@ Download [index.html](index.html) and open it in a browser. No installation, int
 Weekly snapshot. Inputs are aggregate demo totals, not transactional data. Missing or zero denominators display N/A. Targets are illustrative, not benchmarks. Cash collection is limited to invoices issued in the selected period. No live integration.
 
 ## Validation
-13 calculation checks passed for the embedded sample periods and missing numerator. Browser visual and interaction checks remain pending. Not a production financial reporting tool.
+13 calculation checks passed for the embedded sample periods and missing numerator. Chromium browser checks passed for all three reporting periods, all four displayed values and statuses per period, management action row counts, desktop (1280px) and mobile (375px) visual layouts, mobile page width, and absence of JavaScript errors or network requests. The tested HTML matched Git blob 94d000bfbd6c3c5d81ebcb8e36dbc1569e389895. HTML was loaded directly into the browser test context; file URL navigation was blocked by the test environment. Other browsers were not tested. Not a production financial reporting tool.
 
 ## Additional management scorecard
 [People, process and communication scorecard](people-process-scorecard.md) adapts personal Notion dashboard structures. The interactive HTML remains a supplemental synthetic-data prototype; it does not yet implement the additional metrics.
