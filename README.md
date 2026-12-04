@@ -15,3 +15,6 @@ Weekly snapshot. Inputs are aggregate demo totals, not transactional data. Missi
 
 ## Validation
 13 calculation checks passed for the embedded sample periods and missing numerator. Browser visual and interaction checks remain pending. Not a production financial reporting tool.
+
+## Additional management scorecard
+[People, process and communication scorecard](people-process-scorecard.md) adapts personal Notion dashboard structures. The interactive HTML remains a supplemental synthetic-data prototype; it does not yet implement the additional metrics.
